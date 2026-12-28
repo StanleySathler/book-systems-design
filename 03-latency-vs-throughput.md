@@ -83,17 +83,6 @@ Suppose your API can process 200 requests per second.
 
 But suddenly, 500 requests arrive every second.
 
-```mermaid
-xychart-beta
-    title "Incoming traffic vs. processing capacity"
-    x-axis ["0m", "1m", "2m", "3m", "4m", "5m"]
-    y-axis "Requests per second" 0 --> 600
-    line [100, 150, 500, 500, 500, 500]
-    line [200, 200, 200, 200, 200, 200]
-```
-
-*First line: incoming requests. Second line: processing capacity.*
-
 Your system receives 300 more requests every second than it can complete.
 
 Those requests must wait somewhere, or be rejected.
